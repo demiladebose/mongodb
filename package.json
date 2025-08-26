@@ -10,4 +10,8 @@
   "author": "",
   "license": "ISC",
   "description": "",
- 
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "mongoose": "^8.18.0"
+  }
+}
